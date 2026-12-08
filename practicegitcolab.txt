@@ -1,2 +1,4 @@
 Add  a Message / Practicing git colab.
 today is tus
+Add  a Message / Practicing git colab
+Today is Tuesday
